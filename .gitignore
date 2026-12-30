@@ -1,0 +1,40 @@
+# Android and Gradle
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+.kotlin/
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+.env
+.env.*
+*.pem
+*.key
+
+# Scans and sample pages never go in the repo
+samples/
+scans/
+*.pdf
+
+# Other
+__pycache__/
+*.log
+*.bak
+*.bak.*
+*.disabled
+.DS_Store
+desktop.ini
+Thumbs.db
